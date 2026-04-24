@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frequently Asked Questions (FAQ) - ADSICK</title>
+    
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .page-header {
+            padding: 100px 0 50px 0;
+            background: linear-gradient(135deg, rgba(74, 0, 224, 0.1), rgba(142, 45, 226, 0.1));
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .content-container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        .faq-item {
+            background: var(--surface);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            margin-bottom: 20px;
+            padding: 25px;
+        }
+        .faq-question {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-family: var(--font-display);
+        }
+        .faq-answer {
+            color: var(--text-muted);
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" style="color: inherit; text-decoration: none;">
+                <img src="assets/images/logo.png" alt="ADSICK Logo" style="height: 36px; width: 36px; object-fit: contain; border-radius: 8px;"> ADSICK
+            </a>
+            <div class="nav-actions">
+                <a href="index.html" class="btn btn-outline">Back to Home</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1 style="font-size: 3rem; margin-bottom: 10px;">Support & FAQ</h1>
+            <p class="text-muted">Everything you need to know about earning, advertising, and managing your ADSICK account.</p>
+        </div>
+    </header>
+
+    <div class="content-container">
+        
+        <div class="faq-item">
+            <div class="faq-question">1. What is ADSICK?</div>
+            <div class="faq-answer">
+                ADSICK is a premier global cryptocurrency earning and advertising platform. We bridge the gap between advertisers seeking high-quality, crypto-native traffic and users looking to earn Bitcoin (BTC) for their time and attention. By participating in our ecosystem—whether it's claiming from our high-yield manual faucet, viewing Paid-To-Click (PTC) advertisements, completing high-paying offerwalls, or referring friends—you earn our internal currency, "SICKS". These coins hold a fixed exchange rate to the US Dollar and are paid out exclusively in Bitcoin directly to your linked FaucetPay micro-wallet. Our infrastructure is powered by Google Firebase, ensuring military-grade security, instantaneous database synchronization, and an uninterrupted earning experience.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">2. How much is 1 SICKS worth?</div>
+            <div class="faq-answer">
+                The ADSICK platform operates on a fixed-value internal economy to protect our users from the extreme volatility of the cryptocurrency markets during the earning phase. Exactly 10,000 SICKS coins are equal to $1.00 USD. This means that 1 SICKS is valued at exactly $0.0001 USD. When you decide to convert your SICKS into your Main BTC Balance for withdrawal, our system queries the real-time global market price of Bitcoin (BTC) against the US Dollar. It mathematically computes the exact amount of Satoshis you are owed based on your USD-equivalent SICKS balance, ensuring you always get the precise fractional Bitcoin value of your earnings at the exact moment of conversion.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">3. How do I withdraw my earnings?</div>
+            <div class="faq-answer">
+                Withdrawing your hard-earned cryptocurrency is a seamless, two-step process designed for maximum security and speed. First, you must navigate to "The Bank" section of your dashboard and convert your accumulated SICKS coins into your Main BTC Balance. The minimum conversion threshold is 100 SICKS. Once your Main BTC Balance reflects your converted funds, you can initiate a withdrawal to your FaucetPay account. You simply need to provide the Bitcoin address linked to your FaucetPay account (or your registered FaucetPay email address). Our minimum withdrawal limit is deliberately set incredibly low at 0.00000500 BTC to ensure that even casual users can cash out their earnings rapidly. Withdrawals are processed instantly via the FaucetPay REST API.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">4. Why is my Faucet claim on cooldown?</div>
+            <div class="faq-answer">
+                To maintain the economic stability of the platform and ensure a fair distribution of rewards to all active members of our community, the manual faucet operates on a strict 5-minute cooldown timer. This cooldown is enforced both locally on your browser and securely on our backend servers using encrypted cryptographic timestamps. Attempting to bypass this cooldown using VPNs, proxies, automated scripts, or browser manipulation will not work and may trigger our automated fraud-detection systems, potentially leading to the permanent suspension of your account and the forfeiture of all unwithdrawn balances. Patience is key to sustainable earning.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">5. Can I withdraw my Advertising Balance?</div>
+            <div class="faq-answer">
+                No. The ADSICK platform utilizes a strict dual-wallet architecture. The Main BTC Balance is generated through your earning activities (or conversions) and is 100% withdrawable to your external wallet. However, the Advertising Balance is a strictly non-withdrawable, locked ledger. It can only be funded via external Bitcoin deposits through our FaucetPay merchant gateway. Funds deposited into the Advertising Balance are intended exclusively for purchasing traffic, creating PTC ad campaigns, and promoting your external links. Under no circumstances can Advertising Balance funds be transferred back to the Main BTC Balance, refunded, or withdrawn. Please only deposit funds you fully intend to spend on our advertising services.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">6. Are there limits on how much I can earn?</div>
+            <div class="faq-answer">
+                Absolutely not. The ADSICK ecosystem is designed to be infinitely scalable. There is no daily cap on the amount of SICKS you can accumulate. As long as advertisers continue to fund PTC campaigns and our third-party offerwall partners supply surveys and tasks, you can continue to earn indefinitely. Furthermore, our highly lucrative referral program offers uncapped passive income. By inviting friends, family, and your social media audience using your unique referral link, you will earn a permanent, lifetime commission of 10% on every single manual faucet claim they make. The more active referrals you generate, the faster your balance will grow.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">7. Why was my account suspended?</div>
+            <div class="faq-answer">
+                Our primary obligation is to protect our advertisers and the integrity of our economy. Therefore, we employ zero-tolerance policies against fraudulent activity. Common reasons for immediate, unappealable account suspension include, but are not limited to: utilizing Virtual Private Networks (VPNs) or proxy servers to mask your true geographical location, deploying automated bots or macros to view PTC ads or claim the faucet, creating multiple accounts (multi-accounting) from the same IP address or device, attempting to manipulate the client-side JavaScript or intercepting network requests to forge false claims, and submitting fraudulent information on third-party offerwalls. If your account was suspended, it means our automated security heuristics detected one or more of these violations with a high degree of mathematical certainty.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">8. How do I contact support for account issues?</div>
+            <div class="faq-answer">
+                If you have thoroughly read this FAQ document and still require assistance regarding an issue not covered here, you may reach out to our support team. We handle all inquiries through our centralized Google Forms ticketing system to ensure requests are properly categorized, queued, and routed to the appropriate department. Please navigate to our Contact Us page (linked in the footer) to submit your ticket. Be sure to include your registered email address, your exact FaucetPay withdrawal address (if applicable), and a highly detailed description of the issue. Due to high volume, please allow up to 72 business hours for a response.
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Professional Footer -->
+    <footer style="background: var(--surface); padding: 60px 0 20px 0; border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 40px; margin-bottom: 40px;">
+                <div>
+                    <div class="logo" style="margin-bottom: 20px;">
+                        <img src="assets/images/logo.png" alt="ADSICK" style="height: 30px; width: 30px; object-fit: contain;"> ADSICK
+                    </div>
+                    <p class="text-muted" style="font-size: 0.85rem;">The premier platform for earning and advertising with Bitcoin.</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 20px; font-size: 1.1rem;">Legal</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="margin-bottom: 10px;"><a href="privacy.html" class="text-muted" style="text-decoration: none;">Privacy Policy</a></li>
+                        <li style="margin-bottom: 10px;"><a href="terms.html" class="text-muted" style="text-decoration: none;">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 20px; font-size: 1.1rem;">Support</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="margin-bottom: 10px;"><a href="faq.html" class="text-muted" style="text-decoration: none;">FAQ</a></li>
+                        <li style="margin-bottom: 10px;"><a href="contact.html" class="text-muted" style="text-decoration: none;">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div style="border-top: 1px solid var(--border-color); padding-top: 20px; text-align: center; color: var(--text-muted); font-size: 0.85rem;">
+                &copy; <span id="currentYear">2026</span> ADSICK. All rights reserved. Powered by FaucetPay.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

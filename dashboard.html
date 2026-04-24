@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - ADSICK</title>
+    
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body>
+
+    <div class="dashboard-layout">
+        
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="dashboard.html" class="sidebar-logo">
+                    <img src="assets/images/logo.png" alt="ADSICK Logo" style="height: 32px; width: 32px; object-fit: contain; border-radius: 6px;"> ADSICK
+                </a>
+            </div>
+
+            <div class="sidebar-nav">
+                <div class="nav-section">
+                    <div class="nav-section-title">Main</div>
+                    <ul class="sidebar-menu">
+                        <li><a href="dashboard.html" class="active"><i class="fas fa-home"></i> Dashboard</a></li>
+                        <li><a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav-section">
+                    <div class="nav-section-title">Earn</div>
+                    <ul class="sidebar-menu">
+                        <li><a href="faucet.html"><i class="fas fa-hand-holding-usd"></i> Faucet</a></li>
+                        <li><a href="ptc.html"><i class="fas fa-mouse-pointer"></i> PTC Ads</a></li>
+                        <li><a href="offers.html"><i class="fas fa-tasks"></i> Offerwalls</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav-section">
+                    <div class="nav-section-title">Finance</div>
+                    <ul class="sidebar-menu">
+                        <li><a href="bank.html"><i class="fas fa-university"></i> Bank (Withdraw)</a></li>
+                        <li><a href="advertise.html"><i class="fas fa-bullhorn"></i> Advertise</a></li>
+                    </ul>
+                </div>
+                
+                <div class="nav-section">
+                    <div class="nav-section-title">More</div>
+                    <ul class="sidebar-menu">
+                        <li><a href="referrals.html"><i class="fas fa-users"></i> Referrals</a></li>
+                        <li><a href="competitions.html"><i class="fas fa-trophy"></i> Competitions</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="user-profile-sm">
+                    <div class="user-avatar" id="userAvatar">A</div>
+                    <div class="user-info">
+                        <div class="user-email" id="userEmailDisplay">loading...</div>
+                    </div>
+                    <button class="btn-logout" id="logoutBtn" title="Log Out">
+                        <i class="fas fa-sign-out-alt"></i>
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            <div class="dashboard-header">
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <button class="mobile-toggle" id="mobileToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <div class="dashboard-title">
+                        <h1>Overview</h1>
+                        <p>Welcome back! Here's your earning summary.</p>
+                    </div>
+                </div>
+                
+                <div class="nav-actions">
+                    <button id="themeToggle" class="theme-toggle" aria-label="Toggle Theme">
+                        <i class="fas fa-sun"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                
+                <div class="card stat-card primary">
+                    <div class="stat-header">
+                        <span class="stat-label">SICKS Balance</span>
+                        <div class="stat-icon"><i class="fas fa-coins"></i></div>
+                    </div>
+                    <div class="stat-value" id="sicksBalance">0.00</div>
+                    <div class="stat-sub">
+                        <i class="fas fa-info-circle"></i> 10,000 SICKS = $1.00 USD
+                    </div>
+                </div>
+
+                <div class="card stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label text-muted">Main BTC Balance</span>
+                        <div class="stat-icon"><i class="fab fa-bitcoin"></i></div>
+                    </div>
+                    <div class="stat-value" id="mainBtcBalance">0.00000000</div>
+                    <div class="stat-sub text-muted">
+                        <i class="fas fa-wallet"></i> Withdrawable to FaucetPay
+                    </div>
+                </div>
+
+                <div class="card stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label text-muted">Ad Balance</span>
+                        <div class="stat-icon"><i class="fas fa-bullseye"></i></div>
+                    </div>
+                    <div class="stat-value" id="adBtcBalance">0.00000000</div>
+                    <div class="stat-sub text-muted">
+                        <i class="fas fa-lock"></i> Locked for advertising only
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="quick-actions">
+                <h3 class="section-title">Quick Actions</h3>
+                <div class="actions-grid">
+                    
+                    <a href="faucet.html" class="action-card">
+                        <i class="fas fa-clock"></i>
+                        <div class="action-info">
+                            <h4>Claim Faucet</h4>
+                            <p>Earn SICKS every 5 mins</p>
+                        </div>
+                    </a>
+
+                    <a href="ptc.html" class="action-card">
+                        <i class="fas fa-eye"></i>
+                        <div class="action-info">
+                            <h4>View Ads</h4>
+                            <p>Get paid for visiting sites</p>
+                        </div>
+                    </a>
+
+                    <a href="bank.html" class="action-card">
+                        <i class="fas fa-exchange-alt"></i>
+                        <div class="action-info">
+                            <h4>Withdraw BTC</h4>
+                            <p>Send earnings to FaucetPay</p>
+                        </div>
+                    </a>
+
+                    <a href="advertise.html" class="action-card">
+                        <i class="fas fa-ad"></i>
+                        <div class="action-info">
+                            <h4>Create Ad</h4>
+                            <p>Drive traffic to your links</p>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="assets/js/firebase-config.js"></script>
+    <script type="module" src="assets/js/dashboard.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

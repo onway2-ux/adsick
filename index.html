@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADSICK - The Ultimate BTC Earning & Advertising Platform</title>
+    <meta name="description" content="Earn BTC through PTC, Faucet, and Offers. Professional SaaS-level earning and advertising platform.">
+    
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="assets/images/logo.png" alt="ADSICK Logo" style="height: 36px; width: 36px; object-fit: contain; border-radius: 8px;"> ADSICK
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#how-it-works" class="nav-link">How it Works</a></li>
+                <li><a href="#advertise" class="nav-link">Advertise</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <button class="btn btn-outline" data-modal="loginModal">Log In</button>
+                <button class="btn btn-primary" data-modal="signupModal">Sign Up</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content animate-fade-in">
+                <h1 class="hero-title">
+                    Earn Real <span class="text-gradient">Bitcoin</span> <br>
+                    While Browsing
+                </h1>
+                <p class="hero-subtitle">
+                    ADSICK is a premium fintech platform where you can earn our internal SICKS coins via Faucets, PTC ads, and Offers, and instantly withdraw as BTC to FaucetPay.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" data-modal="signupModal">
+                        <i class="fas fa-rocket"></i> Start Earning
+                    </button>
+                    <button class="btn btn-outline" data-modal="loginModal">
+                        <i class="fas fa-bullhorn"></i> Create Ad Campaign
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" style="padding: 100px 0; background: var(--surface);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 15px;">Why Choose <span class="text-gradient">ADSICK</span>?</h2>
+                <p class="text-muted" style="max-width: 600px; margin: 0 auto;">We combine cutting-edge fintech design with an ultra-secure and lucrative Bitcoin earning ecosystem.</p>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <!-- Feature 1 -->
+                <div class="card" style="text-align: center; padding: 40px 20px;">
+                    <i class="fas fa-bolt fa-3x text-primary" style="margin-bottom: 20px;"></i>
+                    <h3 style="margin-bottom: 15px;">Instant Withdrawals</h3>
+                    <p class="text-muted">Get paid directly to your FaucetPay wallet instantly. No waiting weeks for your hard-earned Bitcoin.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="card" style="text-align: center; padding: 40px 20px;">
+                    <i class="fas fa-shield-alt fa-3x text-primary" style="margin-bottom: 20px;"></i>
+                    <h3 style="margin-bottom: 15px;">Secure Platform</h3>
+                    <p class="text-muted">Powered by Firebase Auth and real-time database architecture, your funds and data are heavily encrypted.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="card" style="text-align: center; padding: 40px 20px;">
+                    <i class="fas fa-users fa-3x text-primary" style="margin-bottom: 20px;"></i>
+                    <h3 style="margin-bottom: 15px;">High Quality Traffic</h3>
+                    <p class="text-muted">Advertisers enjoy highly engaged crypto-enthusiast traffic. Real views, real people, real results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" style="padding: 100px 0; background: var(--bg-color);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 15px;">How It <span class="text-gradient">Works</span></h2>
+                <p class="text-muted" style="max-width: 600px; margin: 0 auto;">Earning crypto has never been this simple. Follow three easy steps to start withdrawing BTC.</p>
+            </div>
+            
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 40px;">
+                <div style="flex: 1; min-width: 250px; text-align: center;">
+                    <div style="width: 80px; height: 80px; border-radius: 50%; background: var(--surface-hover); display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto; font-size: 2rem; font-weight: bold; color: var(--primary);">1</div>
+                    <h3 style="margin-bottom: 10px;">Create Account</h3>
+                    <p class="text-muted">Sign up securely and verify your email to unlock your dashboard.</p>
+                </div>
+                <div style="flex: 1; min-width: 250px; text-align: center;">
+                    <div style="width: 80px; height: 80px; border-radius: 50%; background: var(--surface-hover); display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto; font-size: 2rem; font-weight: bold; color: var(--primary);">2</div>
+                    <h3 style="margin-bottom: 10px;">Complete Tasks</h3>
+                    <p class="text-muted">Claim the faucet, view PTC ads, and complete offerwalls to earn SICKS.</p>
+                </div>
+                <div style="flex: 1; min-width: 250px; text-align: center;">
+                    <div style="width: 80px; height: 80px; border-radius: 50%; background: var(--surface-hover); display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto; font-size: 2rem; font-weight: bold; color: var(--primary);">3</div>
+                    <h3 style="margin-bottom: 10px;">Withdraw BTC</h3>
+                    <p class="text-muted">Convert SICKS to BTC and instantly transfer to your FaucetPay wallet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advertise Section CTA -->
+    <section id="advertise" style="padding: 100px 0; background: linear-gradient(135deg, rgba(74, 0, 224, 0.1), rgba(142, 45, 226, 0.1)); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+        <div class="container" style="text-align: center;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Ready to grow your crypto project?</h2>
+            <p class="text-muted" style="max-width: 600px; margin: 0 auto 40px auto; font-size: 1.1rem;">Deposit BTC via FaucetPay and launch PTC ad campaigns instantly. Reach thousands of daily active users today.</p>
+            <button class="btn btn-primary" data-modal="signupModal" style="font-size: 1.2rem; padding: 15px 30px;">
+                Start Advertising Now <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Professional Footer -->
+    <footer style="background: var(--surface); padding: 60px 0 20px 0; border-top: 1px solid var(--border-color);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-bottom: 40px;">
+                <!-- Brand -->
+                <div>
+                    <div class="logo" style="margin-bottom: 20px;">
+                        <img src="assets/images/logo.png" alt="ADSICK" style="height: 30px; width: 30px; object-fit: contain; border-radius: 6px;"> ADSICK
+                    </div>
+                    <p class="text-muted" style="font-size: 0.9rem;">The premier platform for earning and advertising with Bitcoin. Built with modern web technologies for maximum performance and security.</p>
+                </div>
+                
+                <!-- Links -->
+                <div>
+                    <h4 style="margin-bottom: 20px; font-size: 1.1rem;">Quick Links</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="margin-bottom: 10px;"><a href="#features" class="text-muted" style="text-decoration: none;">Features</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#how-it-works" class="text-muted" style="text-decoration: none;">How It Works</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#advertise" class="text-muted" style="text-decoration: none;">Advertise</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#" data-modal="loginModal" class="text-muted" style="text-decoration: none;">Log In</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Support -->
+                <div>
+                    <h4 style="margin-bottom: 20px; font-size: 1.1rem;">Support</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="margin-bottom: 10px;"><a href="faq.html" class="text-muted" style="text-decoration: none;">FAQ</a></li>
+                        <li style="margin-bottom: 10px;"><a href="contact.html" class="text-muted" style="text-decoration: none;">Contact Us</a></li>
+                        <li style="margin-bottom: 10px;"><a href="terms.html" class="text-muted" style="text-decoration: none;">Terms of Service</a></li>
+                        <li style="margin-bottom: 10px;"><a href="privacy.html" class="text-muted" style="text-decoration: none;">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Social -->
+                <div>
+                    <h4 style="margin-bottom: 20px; font-size: 1.1rem;">Connect</h4>
+                    <div style="display: flex; gap: 15px;">
+                        <a href="#" style="color: var(--text-muted); font-size: 1.5rem; transition: var(--transition);"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: var(--text-muted); font-size: 1.5rem; transition: var(--transition);"><i class="fab fa-discord"></i></a>
+                        <a href="#" style="color: var(--text-muted); font-size: 1.5rem; transition: var(--transition);"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="border-top: 1px solid var(--border-color); padding-top: 20px; text-align: center; color: var(--text-muted); font-size: 0.85rem;">
+                &copy; <span id="currentYear">2026</span> ADSICK. All rights reserved. Powered by FaucetPay.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal">
+            <button class="modal-close"><i class="fas fa-times"></i></button>
+            
+            <div class="modal-header">
+                <h2 class="modal-title">Welcome Back</h2>
+                <p class="modal-subtitle">Log in to your ADSICK account</p>
+            </div>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label class="form-label">Email Address</label>
+                    <input type="email" id="loginEmail" class="form-control" required placeholder="name@example.com">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Password</label>
+                    <input type="password" id="loginPassword" class="form-control" required placeholder="••••••••">
+                </div>
+                <button type="submit" id="loginBtn" class="btn btn-primary btn-block">
+                    Log In <i class="fas fa-arrow-right"></i>
+                </button>
+            </form>
+
+            <div class="auth-divider">
+                <span>OR</span>
+            </div>
+
+            <button class="btn btn-google btn-block">
+                <i class="fab fa-google text-danger"></i> Continue with Google
+            </button>
+
+            <div class="form-footer">
+                Don't have an account? <a id="switchToSignup">Sign Up</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal-overlay" id="signupModal">
+        <div class="modal">
+            <button class="modal-close"><i class="fas fa-times"></i></button>
+            
+            <div class="modal-header">
+                <h2 class="modal-title">Create Account</h2>
+                <p class="modal-subtitle">Start earning BTC today</p>
+            </div>
+
+            <form id="signupForm">
+                <div class="form-group">
+                    <label class="form-label">Email Address</label>
+                    <input type="email" id="signupEmail" class="form-control" required placeholder="name@example.com">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Password</label>
+                    <input type="password" id="signupPassword" class="form-control" required placeholder="Min 6 characters" minlength="6">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Confirm Password</label>
+                    <input type="password" id="signupConfirmPassword" class="form-control" required placeholder="Confirm password">
+                </div>
+                <button type="submit" id="signupBtn" class="btn btn-primary btn-block">
+                    Create Account <i class="fas fa-user-plus"></i>
+                </button>
+            </form>
+
+            <div class="auth-divider">
+                <span>OR</span>
+            </div>
+
+            <button class="btn btn-google btn-block">
+                <i class="fab fa-google text-danger"></i> Sign Up with Google
+            </button>
+
+            <div class="form-footer">
+                Already have an account? <a id="switchToLogin">Log In</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <!-- Type module is required for Firebase ES6 imports -->
+    <script type="module" src="assets/js/firebase-config.js"></script>
+    <script type="module" src="assets/js/auth.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

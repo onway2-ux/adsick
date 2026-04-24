@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offers - ADSICK</title>
+    
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+    <style>
+        .offerwall-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 24px;
+            margin-top: 20px;
+        }
+        .offer-card {
+            background: var(--surface);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 30px 20px;
+            text-align: center;
+            transition: var(--transition);
+        }
+        .offer-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: var(--shadow-md);
+        }
+        .offer-logo {
+            width: 80px;
+            height: 80px;
+            background: var(--surface-hover);
+            border-radius: var(--radius-md);
+            margin: 0 auto 15px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--text-muted);
+        }
+        .offer-card h3 {
+            margin-bottom: 10px;
+        }
+        .offer-card p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="dashboard-layout">
+        
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="dashboard.html" class="sidebar-logo">
+                    <img src="assets/images/logo.png" alt="ADSICK Logo" style="height: 32px; width: 32px; object-fit: contain; border-radius: 6px;"> ADSICK
+                </a>
+            </div>
+
+            <div class="sidebar-nav">
+                <div class="nav-section">
+                    <div class="nav-section-title">Main</div>
+                    <ul class="sidebar-menu">
+                        <li><a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+                        <li><a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav-section">
+                    <div class="nav-section-title">Earn</div>
+                    <ul class="sidebar-menu">
+                        <li><a href="faucet.html"><i class="fas fa-hand-holding-usd"></i> Faucet</a></li>
+                        <li><a href="ptc.html"><i class="fas fa-mouse-pointer"></i> PTC Ads</a></li>
+                        <li><a href="offers.html" class="active"><i class="fas fa-tasks"></i> Offerwalls</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav-section">
+                    <div class="nav-section-title">Finance</div>
+                    <ul class="sidebar-menu">
+                        <li><a href="bank.html"><i class="fas fa-university"></i> Bank (Withdraw)</a></li>
+                        <li><a href="advertise.html"><i class="fas fa-bullhorn"></i> Advertise</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="sidebar-footer">
+                <div class="user-profile-sm">
+                    <div class="user-info">
+                        <div class="user-email">Balance: <span id="sicksBalanceSidebar" class="text-gradient">0</span> SICKS</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="dashboard-header">
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <button class="mobile-toggle" id="mobileToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <div class="dashboard-title">
+                        <h1>Offerwalls</h1>
+                        <p>Complete surveys, download apps, and play games to earn massive SICKS rewards.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="offerwall-grid">
+                
+                <div class="offer-card">
+                    <div class="offer-logo"><i class="fas fa-chart-pie"></i></div>
+                    <h3>SurveyPartner</h3>
+                    <p>High paying surveys and daily polls.</p>
+                    <button class="btn btn-outline btn-block" onclick="window.showToast('Integration coming soon!', 'info')">Open Offerwall</button>
+                </div>
+
+                <div class="offer-card">
+                    <div class="offer-logo"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>AppInstalls</h3>
+                    <p>Earn by testing new mobile games and apps.</p>
+                    <button class="btn btn-outline btn-block" onclick="window.showToast('Integration coming soon!', 'info')">Open Offerwall</button>
+                </div>
+
+                <div class="offer-card">
+                    <div class="offer-logo"><i class="fas fa-video"></i></div>
+                    <h3>VideoRewards</h3>
+                    <p>Watch short video clips to earn passive SICKS.</p>
+                    <button class="btn btn-outline btn-block" onclick="window.showToast('Integration coming soon!', 'info')">Open Offerwall</button>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="assets/js/firebase-config.js"></script>
+    <script type="module">
+        import { auth, db } from './assets/js/firebase-config.js';
+        import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-auth.js";
+        import { ref, onValue } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-database.js";
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const sidebarBalance = document.getElementById('sicksBalanceSidebar');
+            
+            onAuthStateChanged(auth, (user) => {
+                if (!user) {
+                    window.location.href = "index.html";
+                    return;
+                }
+                const userRef = ref(db, 'users/' + user.uid);
+                onValue(userRef, (snapshot) => {
+                    const data = snapshot.val();
+                    if (data && sidebarBalance) {
+                        sidebarBalance.textContent = parseFloat(data.sicksCoins || 0).toFixed(2);
+                    }
+                });
+            });
+        });
+    </script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

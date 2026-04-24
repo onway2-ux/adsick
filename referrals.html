@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Referrals - ADSICK</title>
+    
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="dashboard.html" class="sidebar-logo">
+                    <img src="assets/images/logo.png" alt="ADSICK Logo" style="height: 32px; width: 32px; object-fit: contain; border-radius: 6px;"> ADSICK
+                </a>
+            </div>
+            <div class="sidebar-nav">
+                <div class="nav-section">
+                    <div class="nav-section-title">Main</div>
+                    <ul class="sidebar-menu">
+                        <li><a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+                        <li><a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a></li>
+                    </ul>
+                </div>
+                <div class="nav-section">
+                    <div class="nav-section-title">Earn</div>
+                    <ul class="sidebar-menu">
+                        <li><a href="faucet.html"><i class="fas fa-hand-holding-usd"></i> Faucet</a></li>
+                        <li><a href="ptc.html"><i class="fas fa-mouse-pointer"></i> PTC Ads</a></li>
+                        <li><a href="offers.html"><i class="fas fa-tasks"></i> Offerwalls</a></li>
+                    </ul>
+                </div>
+                <div class="nav-section">
+                    <div class="nav-section-title">Finance</div>
+                    <ul class="sidebar-menu">
+                        <li><a href="bank.html"><i class="fas fa-university"></i> Bank (Withdraw)</a></li>
+                        <li><a href="advertise.html"><i class="fas fa-bullhorn"></i> Advertise</a></li>
+                    </ul>
+                </div>
+                <div class="nav-section">
+                    <div class="nav-section-title">More</div>
+                    <ul class="sidebar-menu">
+                        <li><a href="referrals.html" class="active"><i class="fas fa-users"></i> Referrals</a></li>
+                        <li><a href="competitions.html"><i class="fas fa-trophy"></i> Competitions</a></li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="dashboard-header">
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <button class="mobile-toggle" id="mobileToggle"><i class="fas fa-bars"></i></button>
+                    <div class="dashboard-title">
+                        <h1>Referral Program</h1>
+                        <p>Invite friends and earn 10% of their faucet claims for life.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-bottom: 30px; text-align: center;">
+                <h3 style="margin-bottom: 15px;">Your Referral Link</h3>
+                <div style="display: flex; gap: 10px; max-width: 600px; margin: 0 auto;">
+                    <input type="text" class="form-control" id="refLink" readonly>
+                    <button class="btn btn-primary" onclick="copyRef()">Copy</button>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="card stat-card primary">
+                    <div class="stat-header">
+                        <span class="stat-label">Total Referrals</span>
+                        <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    </div>
+                    <div class="stat-value">0</div>
+                </div>
+                <div class="card stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label text-muted">Referral Earnings</span>
+                        <div class="stat-icon"><i class="fas fa-coins"></i></div>
+                    </div>
+                    <div class="stat-value">0.00</div>
+                    <div class="stat-sub text-muted">SICKS</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="assets/js/firebase-config.js"></script>
+    <script type="module">
+        import { auth, db } from './assets/js/firebase-config.js';
+        import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-auth.js";
+        import { ref, get } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-database.js";
+
+        onAuthStateChanged(auth, async (user) => {
+            if (!user) window.location.href = "index.html";
+            const userRef = ref(db, `users/${user.uid}`);
+            const snapshot = await get(userRef);
+            if (snapshot.exists()) {
+                const code = snapshot.val().referralCode || user.uid;
+                document.getElementById('refLink').value = `${window.location.origin}/?ref=${code}`;
+            }
+        });
+
+        window.copyRef = function() {
+            const input = document.getElementById('refLink');
+            input.select();
+            document.execCommand('copy');
+            window.showToast("Copied to clipboard!", "success");
+        }
+    </script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
